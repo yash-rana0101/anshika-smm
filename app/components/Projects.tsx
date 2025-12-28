@@ -6,10 +6,10 @@ import { FaArrowUp, FaEye, FaHeart, FaUsers, FaInstagram, FaExternalLinkAlt } fr
 
 const instagramPosts = [
   {
-    title: 'Viral Wedding Reel',
+    title: 'Viral Reel',
     url: 'https://www.instagram.com/reel/DI8f3j4p_Xq/',
     thumbnail: '🎥',
-    description: 'Creative wedding content that resonated with the audience',
+    description: 'Creative content that resonated with the audience',
     metrics: [
       { label: 'Engagement', value: 'High', icon: FaHeart },
       { label: 'Reach', value: 'Viral', icon: FaEye },
